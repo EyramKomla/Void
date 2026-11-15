@@ -2,26 +2,17 @@
 
 import { useState } from "react";
 import Image from "next/image";
-import { categories, posts, type Category } from "./data";
+import Link from "next/link";
+import { useSearchParams } from "next/navigation";
+import { categories, posts } from "./data";
+import { pillBase, pillState } from "./pill";
 import { motion, AnimatePresence } from "motion/react";
 
-/**
- * Pill styling. `selected === null` is the home (cloud) state, where featured
- * categories read as selected.
- */
-function pillState(category: Category, selected: string | null) {
-    const isSelected = selected === category.id || (selected === null && !!category.featured);
-    if (category.featured) {
-        return isSelected ? "border-[#FF0000] bg-[#FF0000]" : "border-[#FF0000] bg-transparent";
-    }
-    return isSelected ? "border-white bg-[#575757]" : "border-white bg-transparent";
-}
-
-const pillBase =
-    "rounded-[24px] border opacity-70 transition-opacity hover:opacity-100 focus-visible:outline-2 focus-visible:outline-white";
-
 export default function CollegeExplorer() {
-    const [selected, setSelected] = useState<string | null>("vss-homage");
+    const requested = useSearchParams().get("category");
+    const [selected, setSelected] = useState<string | null>(
+        categories.some((c) => c.id === requested) ? requested : "vss-homage",
+    );
     const toggle = (id: string) => id === selected ? setSelected("vss-homage") : setSelected(id);
 
     return (
@@ -87,7 +78,11 @@ export default function CollegeExplorer() {
                                     <>
                                         <ul className="grid grid-cols-1 gap-x-[135px] gap-y-[66px] md:grid-cols-2">
                                             {posts.map((post) => (
-                                                <li key={post.id} className="flex gap-[25px]">
+                                                <li key={post.id}>
+                                                    <Link
+                                                        href={`/experimental-college/${selected}/${post.id}`}
+                                                        className="flex gap-[25px]"
+                                                    >
                                                     <div className="relative size-[102px] shrink-0 overflow-hidden">
                                                         <Image src={post.image} alt="" fill sizes="102px" className="object-cover" />
                                                     </div>
@@ -105,6 +100,7 @@ export default function CollegeExplorer() {
                                                         </ul>
                                                         <p className="mt-auto pt-3 text-[8px] tracking-[-0.05em]">{post.date}</p>
                                                     </div>
+                                                    </Link>
                                                 </li>
                                             ))}
                                         </ul>

@@ -7,16 +7,16 @@ const linkClass = "block hover:opacity-100 focus-visible:outline-2 focus-visible
 
 export default function Footer() {
     return (
-        <footer className="relative mt-14 w-full overflow-hidden pb-3 md:mt-8">
+        <footer className="relative w-full overflow-hidden pb-3">
             <Image src={footerArt} alt="" className="pointer-events-none absolute inset-x-0 bottom-0 h-full w-full object-cover object-top" />
 
-            <div className="relative flex flex-row justify-center gap-12 px-8 pt-14 max-md:flex-col max-md:items-center max-md:gap-y-15 md:px-[107px]">
+            <div className="relative flex flex-row justify-center gap-12 px-8 pt-8 max-md:flex-col max-md:items-center max-md:gap-y-15 md:px-[107px]">
 
                 <div className="text-center md:text-left flex-1 max-md:w-full">
                     <p className="text-[1.375rem] tracking-[-0.04em]">Navigation</p>
                     <ul className="text-sm leading-[1.2] tracking-[-0.05em] opacity-50">
                         <li><Link href="/home" className={linkClass}>Home</Link></li>
-                        <li><Link href="#" className={linkClass}>Gallery</Link></li>
+                        <li><Link href="/community/gallery" className={linkClass}>Gallery</Link></li>
                         <li><Link href="#" className={linkClass}>FAQ</Link></li>
                     </ul>
                 </div>

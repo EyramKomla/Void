@@ -17,7 +17,7 @@ export type Category = {
 
 export const categories: Category[] = [
     { id: "architecture", label: "ARCHITECTURE", cloud: { x: 368.4, y: 90, w: 319.2, h: 68.4 } },
-    { id: "film-&-photography", label: "FILM & PHOTOGRAPHY", cloud: { x: 477.6, y: 177.6, w: 475.6, h: 69.6 } },
+    { id: "film-and-photography", label: "FILM & PHOTOGRAPHY", cloud: { x: 477.6, y: 177.6, w: 475.6, h: 69.6 } },
     { id: "fashion", label: "FASHION", cloud: { x: 210, y: 172.8, w: 245.1, h: 68.4 } },
     { id: "creative-business", label: "CREATIVE BUSINESS", cloud: { x: 175.2, y: 0, w: 433.2, h: 68.4 } },
     { id: "music", label: "MUSIC", cloud: { x: 724.8, y: 270, w: 165.3, h: 68.4 } },
@@ -44,7 +44,7 @@ export type Post = {
 export const posts: Post[] = [
     {
         id: "breakroom",
-        title: "Intro to Void’s Virtual\nBreakRoom",
+        title: "Intro to Void's Virtual\nBreakRoom",
         date: "10/OCTOBER/2026",
         image: cry,
         tags: ["COMMUNITY", "VIRTUAL"],
@@ -72,7 +72,7 @@ export const posts: Post[] = [
         date: "21/JULY/2026",
         image: beforeAfter,
         tags: ["COMMUNITY", "SPOTLIGHT"],
-        categories: ["culture", "film-photography", "creative-business"],
+        categories: ["culture", "film-and-photography", "creative-business"],
     },
     {
         id: "intro-vss",

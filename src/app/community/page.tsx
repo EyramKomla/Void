@@ -4,20 +4,17 @@ import Link from "next/link";
 import heroBg from "@/assets/images/community/comm-hero-bg-7ff329.png";
 import texture from "@/assets/images/community/comm-texture.png";
 import emblem from "@/assets/images/community/comm-emblem.png";
-import idFront from "@/assets/images/community/id-front.png";
-import idBack from "@/assets/images/community/id-back.png";
 import discord from "@/assets/images/community/discord.svg";
 import vector from "@/assets/images/community/comm-vector.svg";
 import Footer from "@/components/Footer";
+import CommunityHeader from "./_components/CommunityHeader";
+import IdGenerator from "./_components/IdGenerator";
 
 
 export const metadata: Metadata = {
     title: "Community | Void Dreams",
     description: "Seek asylum. Join the Void Dreams community.",
 };
-
-const navLinks = ["Gallery", "Blog", "Opportunities"];
-const fields = ["ALTER EGO", "WYA", "WORK"];
 
 export default function CommunityPage() {
 
@@ -37,13 +34,7 @@ export default function CommunityPage() {
                 className="pointer-events-none absolute top-[723px] left-1/2 h-[2500px] w-[2500px] max-w-none -translate-x-1/2 opacity-[0.21]"
             />
 
-            <nav className="relative flex w-full flex-wrap gap-6 px-6 pt-[53px] text-xl tracking-[-0.05em] md:gap-[28px] md:px-[52px]">
-                {navLinks.map((label) => (
-                    <Link key={label} href="#" className="hover:opacity-70 focus-visible:outline-2 focus-visible:outline-white">
-                        {label}
-                    </Link>
-                ))}
-            </nav>
+            <CommunityHeader />
 
             <Link href="/home">
                 <Image src={vector} alt="" aria-hidden className="max-md:w-20 fixed bottom-8 right-2 max-md:top-8 z-1000" />
@@ -71,53 +62,7 @@ We are here to ignite a creative revolution. To empower, uplift, and inspire a g
 Void Dreams exists to uplift, to challenge, and to create space for people to dream freely and build boldly.`}
             </p>
 
-            <section className="gap-15 relative mt-24 flex w-full flex-col items-center px-4 md:mt-[80px]">
-                <div className="relative top-10 flex flex-col items-center justify-center">
-                    <h2 className="text-center text-5xl tracking-[-0.05em] md:text-[60px]">REBELZ ID</h2>
-                    <p className="text-xl tracking-[-0.05em] text-[#AAAAAA]">ID GENERATOR</p>
-                </div>
-
-                <div className="flex w-full max-w-[1100px] flex-col items-center gap-10 md:flex-row md:justify-center md:gap-4">
-                    <figure className="flex w-full max-w-[488px] flex-col items-center">
-                        <Image src={idFront} alt="Rebelz ID, front" className="h-auto w-full" />
-                        <figcaption className="-mt-10 text-xl tracking-[-0.05em]">FRONT</figcaption>
-                    </figure>
-                    <figure className="flex w-full max-w-[502px] flex-col items-center">
-                        <Image src={idBack} alt="Rebelz ID, back" className="h-auto w-full" />
-                        <figcaption className="-mt-10 text-xl tracking-[-0.05em]">BACK</figcaption>
-                    </figure>
-                </div>
-
-                <div className="flex w-full max-w-[562px] flex-col gap-[70px]">
-                    {fields.map((label) => (
-                        <input
-                            key={label}
-                            type="text"
-                            aria-label={label}
-                            placeholder={label}
-                            className="w-full border-0 border-b border-white bg-transparent pb-1 text-xl tracking-[-0.05em] text-white outline-none placeholder:text-white focus-visible:border-b-2"
-                        />
-                    ))}
-                </div>
-
-                <div
-                    role="presentation"
-                    className="flex h-[241px] w-[263px] items-center justify-center rounded-[5px] bg-[#D9D9D9] px-14 text-center text-[15px] leading-[1.2] tracking-[-0.04em] text-[#160000] shadow-[inset_-5px_3px_2px_rgba(0,0,0,0.3)]"
-                >
-                    Drag your image here
-                    <br />
-                    or click to browse
-                </div>
-
-                <p className="max-w-[613px] px-2 text-center text-xl leading-[1.2] tracking-[-0.04em]">
-                    This ID is not a marketing campaign aimed at getting random people into our community. This ID is an important part of the Void Dreams world reserved for people who resonate with our mission and those who want to participate in the growth of the community long term.
-                </p>
-
-                <button type="button" className={`button3d h-10 w-[176px] md:relative md:bottom-5`}>
-                    GENERATE
-                </button>
-
-            </section>
+            <IdGenerator />
 
             <Footer />
         </main>

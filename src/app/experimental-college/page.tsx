@@ -1,3 +1,4 @@
+import { Suspense } from "react";
 import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
@@ -15,8 +16,10 @@ export default function ExperimentalCollegePage() {
         <main className="font-syne-mono relative flex min-h-dvh w-full flex-1 flex-col items-center overflow-hidden bg-[#060000] text-white">
             <h1 className="sr-only">Experimental College</h1>
 
-            <div className="flex w-full flex-1 flex-col">
-                <CollegeExplorer />
+            <div className="flex w-full min-h-dvh flex-1 flex-col justify-center">
+                <Suspense>
+                    <CollegeExplorer />
+                </Suspense>
             </div>
 
             <Footer />
