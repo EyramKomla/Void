@@ -10,7 +10,7 @@ type NavLabel = (typeof navLinks)[number]["label"];
 
 export default function CommunityHeader({ active }: { active?: NavLabel }) {
     return (
-        <nav className="relative flex w-full flex-wrap gap-6 px-6 pt-[53px] text-xl tracking-[-0.05em] md:gap-[28px] md:px-[52px]">
+        <nav className="relative flex w-full flex-wrap gap-3 px-6 pt-[53px] text-xl tracking-[-0.05em] md:gap-[28px] md:px-[52px]">
             {navLinks.map(({ label, href }) => (
                 <Link
                     key={label}
