@@ -37,12 +37,12 @@ export default function Footer() {
                 </div>
 
 
-                <div className="flex flex-col items-center gap-6 md:items-end flex-1">
-                    <div className="flex flex-col items-center md:items-start w-[135px]">
-                        <span className="text-[1.375rem] tracking-[-0.04em] md:pl-0">JOIN US</span>
+                <div className="flex flex-col items-center gap-6 md:items-end flex-1 w-[135px]">
+                    <div className="flex flex-col items-center md:items-end w-[135px]">
+                        <div className="text-[1.375rem] tracking-[-0.04em] md:pl-0 md:self-stretch md:text-right">JOIN US</div>
                         <Socials />
                     </div>
-                    <div className="space-y-1 w-[143px] md:pl-2 text-center md:text-left">
+                    <div className="space-y-1 w-[143px] md:pl-2 text-center md:text-right">
                         <p className="text-base tracking-[-0.04em]">Contacts</p>
                         <ul className="text-sm leading-[1.2] tracking-[-0.05em] opacity-50">
                             <li><Link href="#" className={linkClass}>Terms &amp; Conditions</Link></li>

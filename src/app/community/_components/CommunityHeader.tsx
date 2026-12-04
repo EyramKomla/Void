@@ -15,13 +15,21 @@ export default function CommunityHeader({ active }: { active?: NavLabel }) {
                 <Link
                     key={label}
                     href={href}
-                    className={`hover:opacity-70 focus-visible:outline-2 focus-visible:outline-white ${
-                        active === label ? "border-b border-white" : ""
-                    }`}
+                    className={`hover:opacity-70 focus-visible:outline-2 focus-visible:outline-white max-md:text-sm ${active === label ? "border-b border-white" : ""
+                        }`}
                 >
                     {label}
                 </Link>
             ))}
+
+            <a
+                href="https://discord.gg/2qDaP66btQ"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="ml-auto transition-colors hover:text-[#5865F2] focus-visible:outline-2 focus-visible:outline-white max-md:text-sm"
+            >
+                Join us on Discord
+            </a>
         </nav>
     );
 }
