@@ -18,9 +18,9 @@ export const metadata: Metadata = {
 };
 
 const icons = [
-    { id: "community", label: "community", src: pipeline, size: 120, dim: true, href: "/community" },
+    { id: "community", label: "community", src: pipeline, size: 120, href: "/community" },
     { id: "dvd", label: "Void DVD", src: voidDvd, size: 120 },
-    { id: "asterisk", label: "Asterisk", src: asterisk, size: 120, dim: true },
+    { id: "asterisk", label: "Asterisk", src: asterisk, size: 120 },
 ];
 
 const linkClass = "block hover:opacity-100 focus-visible:outline-2 focus-visible:outline-white";
@@ -65,7 +65,7 @@ export default function HomePage() {
                     <span className="text-[1.375rem] tracking-[-0.04em]">JOIN US</span>
                     <Socials />
                     <p className="mt-[6px] text-[0.9375rem] tracking-[-0.04em] opacity-40">
-                        Copyright Void Dreams 2019
+                        © Void Dreams 2026
                     </p>
                 </div>
 

@@ -52,7 +52,7 @@ export default function Footer() {
                 </div>
             </div>
 
-            <p className="relative mt-8 text-center text-[0.9375rem] tracking-[-0.04em] opacity-40">Copyright Void Dreams 2019</p>
+            <p className="relative mt-8 text-center text-[0.9375rem] tracking-[-0.04em] opacity-40">© Void Dreams 2026</p>
         </footer>
     );
 }
